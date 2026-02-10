@@ -1,0 +1,440 @@
+/* Laporan Page Custom Styling - Cards with Dark Mode, Buttons Fixed */
+
+/* Cards - Dark Mode Responsive */
+.laporan-card {
+    background-color: #ffffff !important;
+    border-radius: 0.75rem !important;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+    padding: 1.5rem !important;
+    transition: all 0.3s ease !important;
+}
+
+html.dark .laporan-card {
+    background-color: #0d0d0d !important;
+}
+
+.laporan-card:hover {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Card Title */
+.laporan-card h3 {
+    color: #1f2937 !important;
+    font-size: 1.125rem !important;
+    font-weight: bold !important;
+}
+
+html.dark .laporan-card h3 {
+    color: #f3f4f6 !important;
+}
+
+/* Card Subtitle */
+.laporan-card p {
+    color: #4b5563 !important;
+    font-size: 0.875rem !important;
+}
+
+html.dark .laporan-card p {
+    color: #d1d5db !important;
+}
+
+/* Card Stats */
+.laporan-card .stat-label {
+    color: #6b7280 !important;
+    font-size: 0.875rem !important;
+}
+
+html.dark .laporan-card .stat-label {
+    color: #9ca3af !important;
+}
+
+.laporan-card .stat-value {
+    color: #1f2937 !important;
+    font-weight: 500 !important;
+}
+
+html.dark .laporan-card .stat-value {
+    color: #f3f4f6 !important;
+}
+
+/* Buttons - ALWAYS SOLID, NO DARK MODE */
+.btn-laporan {
+    transition: all 0.3s ease !important;
+    text-decoration: none !important;
+    display: inline-block !important;
+    border: none !important;
+    cursor: pointer !important;
+    font-weight: 500 !important;
+    border-radius: 0.5rem !important;
+    padding: 0.5rem 1rem !important;
+    text-align: center !important;
+    color: #ffffff !important;
+}
+
+/* Blue Button - FIXED, NO DARK MODE OVERRIDE */
+.btn-blue {
+    background-color: #2563eb !important;
+}
+
+.btn-blue:hover {
+    background-color: #1d4ed8 !important;
+}
+
+html.dark .btn-blue {
+    background-color: #2563eb !important;
+}
+
+html.dark .btn-blue:hover {
+    background-color: #1d4ed8 !important;
+}
+
+/* Green Button - FIXED, NO DARK MODE OVERRIDE */
+.btn-green {
+    background-color: #16a34a !important;
+}
+
+.btn-green:hover {
+    background-color: #15803d !important;
+}
+
+html.dark .btn-green {
+    background-color: #16a34a !important;
+}
+
+html.dark .btn-green:hover {
+    background-color: #15803d !important;
+}
+
+/* Orange Button - FIXED, NO DARK MODE OVERRIDE */
+.btn-orange {
+    background-color: #ea580c !important;
+}
+
+.btn-orange:hover {
+    background-color: #c2410c !important;
+}
+
+html.dark .btn-orange {
+    background-color: #ea580c !important;
+}
+
+html.dark .btn-orange:hover {
+    background-color: #c2410c !important;
+}
+
+/* Purple Button - FIXED, NO DARK MODE OVERRIDE */
+.btn-purple {
+    background-color: #9333ea !important;
+}
+
+.btn-purple:hover {
+    background-color: #7e22ce !important;
+}
+
+html.dark .btn-purple {
+    background-color: #9333ea !important;
+}
+
+html.dark .btn-purple:hover {
+    background-color: #7e22ce !important;
+}
+
+/* Pink Button - FIXED, NO DARK MODE OVERRIDE */
+.btn-pink {
+    background-color: #ec4899 !important;
+}
+
+.btn-pink:hover {
+    background-color: #db2777 !important;
+}
+
+html.dark .btn-pink {
+    background-color: #ec4899 !important;
+}
+
+html.dark .btn-pink:hover {
+    background-color: #db2777 !important;
+}
+
+/* Teal Button - FIXED, NO DARK MODE OVERRIDE */
+.btn-teal {
+    background-color: #14b8a6 !important;
+}
+
+.btn-teal:hover {
+    background-color: #0d9488 !important;
+}
+
+html.dark .btn-teal {
+    background-color: #14b8a6 !important;
+}
+
+html.dark .btn-teal:hover {
+    background-color: #0d9488 !important;
+}
+
+/* Indigo Button - FIXED, NO DARK MODE OVERRIDE */
+.btn-indigo {
+    background-color: #6366f1 !important;
+}
+
+.btn-indigo:hover {
+    background-color: #4f46e5 !important;
+}
+
+html.dark .btn-indigo {
+    background-color: #6366f1 !important;
+}
+
+html.dark .btn-indigo:hover {
+    background-color: #4f46e5 !important;
+}
+
+/* Quick Export Container */
+.quick-export-container {
+    background-color: #ffffff !important;
+    border-radius: 0.75rem !important;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+    padding: 1.5rem !important;
+}
+
+html.dark .quick-export-container {
+    background-color: #0d0d0d !important;
+}
+
+.quick-export-container h3 {
+    color: #1f2937 !important;
+    font-size: 1.125rem !important;
+    font-weight: bold !important;
+}
+
+html.dark .quick-export-container h3 {
+    color: #f3f4f6 !important;
+}
+
+.quick-export-container p {
+    color: #4b5563 !important;
+}
+
+html.dark .quick-export-container p {
+    color: #d1d5db !important;
+}
+
+/* Statistik Box */
+.statistik-box {
+    background-color: #ffffff !important;
+}
+
+html.dark .statistik-box {
+    background-color: #0d0d0d !important;
+}
+
+.statistik-item {
+    border-radius: 0.5rem !important;
+    padding: 1rem !important;
+    background-color: #f3f4f6 !important;
+}
+
+html.dark .statistik-item {
+    background-color: #0d0d0d !important;
+}
+
+.statistik-item .stat-number {
+    font-size: 1.875rem !important;
+    font-weight: bold !important;
+}
+
+.statistik-item .stat-title {
+    font-size: 0.875rem !important;
+    margin-top: 0.5rem !important;
+    color: #1f2937 !important;
+}
+
+html.dark .statistik-item .stat-title {
+    color: #d1d5db !important;
+}
+
+/* ==================================================== */
+/* BUTTON OVERRIDE - SPECIFIC TO LAPORAN PAGES ONLY */
+/* Only override buttons in laporan pages, not globally */
+/* ==================================================== */
+
+/* Blue buttons - Always light mode blue (LAPORAN PAGES ONLY) */
+body.laporan-page html.dark button.bg-blue-600,
+body.laporan-page html.dark button.bg-blue-700,
+body.laporan-page html.dark button.bg-blue-800,
+body.laporan-page html.dark button.bg-blue-900,
+body.laporan-page html.dark a.bg-blue-600,
+body.laporan-page html.dark a.bg-blue-700,
+body.laporan-page html.dark a.bg-blue-800,
+body.laporan-page html.dark a.bg-blue-900,
+body.laporan-page html.dark button[class*="bg-blue-"],
+body.laporan-page html.dark a[class*="bg-blue-"] {
+    background-color: #2563eb !important;
+    color: white !important;
+}
+
+body.laporan-page html.dark button.bg-blue-600:hover,
+body.laporan-page html.dark button.bg-blue-700:hover,
+body.laporan-page html.dark button.bg-blue-800:hover,
+body.laporan-page html.dark button.bg-blue-900:hover,
+body.laporan-page html.dark a.bg-blue-600:hover,
+body.laporan-page html.dark a.bg-blue-700:hover,
+body.laporan-page html.dark a.bg-blue-800:hover,
+body.laporan-page html.dark a.bg-blue-900:hover,
+body.laporan-page html.dark button[class*="bg-blue-"]:hover,
+body.laporan-page html.dark a[class*="bg-blue-"]:hover {
+    background-color: #1d4ed8 !important;
+}
+
+/* Green buttons - Always light mode green (LAPORAN PAGES ONLY) */
+body.laporan-page html.dark button.bg-green-600,
+body.laporan-page html.dark button.bg-green-700,
+body.laporan-page html.dark button.bg-green-800,
+body.laporan-page html.dark button.bg-green-900,
+body.laporan-page html.dark a.bg-green-600,
+body.laporan-page html.dark a.bg-green-700,
+body.laporan-page html.dark a.bg-green-800,
+body.laporan-page html.dark a.bg-green-900,
+body.laporan-page html.dark button[class*="bg-green-"],
+body.laporan-page html.dark a[class*="bg-green-"] {
+    background-color: #16a34a !important;
+    color: white !important;
+}
+
+body.laporan-page html.dark button.bg-green-600:hover,
+body.laporan-page html.dark button.bg-green-700:hover,
+body.laporan-page html.dark button.bg-green-800:hover,
+body.laporan-page html.dark button.bg-green-900:hover,
+body.laporan-page html.dark a.bg-green-600:hover,
+body.laporan-page html.dark a.bg-green-700:hover,
+body.laporan-page html.dark a.bg-green-800:hover,
+body.laporan-page html.dark a.bg-green-900:hover,
+body.laporan-page html.dark button[class*="bg-green-"]:hover,
+body.laporan-page html.dark a[class*="bg-green-"]:hover {
+    background-color: #15803d !important;
+}
+
+/* Red buttons - Always light mode red (LAPORAN PAGES ONLY) */
+body.laporan-page html.dark button.bg-red-600,
+body.laporan-page html.dark button.bg-red-700,
+body.laporan-page html.dark button.bg-red-800,
+body.laporan-page html.dark button.bg-red-900,
+body.laporan-page html.dark a.bg-red-600,
+body.laporan-page html.dark a.bg-red-700,
+body.laporan-page html.dark a.bg-red-800,
+body.laporan-page html.dark a.bg-red-900,
+body.laporan-page html.dark button[class*="bg-red-"],
+body.laporan-page html.dark a[class*="bg-red-"] {
+    background-color: #dc2626 !important;
+    color: white !important;
+}
+
+body.laporan-page html.dark button.bg-red-600:hover,
+body.laporan-page html.dark button.bg-red-700:hover,
+body.laporan-page html.dark button.bg-red-800:hover,
+body.laporan-page html.dark button.bg-red-900:hover,
+body.laporan-page html.dark a.bg-red-600:hover,
+body.laporan-page html.dark a.bg-red-700:hover,
+body.laporan-page html.dark a.bg-red-800:hover,
+body.laporan-page html.dark a.bg-red-900:hover,
+body.laporan-page html.dark button[class*="bg-red-"]:hover,
+body.laporan-page html.dark a[class*="bg-red-"]:hover {
+    background-color: #b91c1c !important;
+}
+
+/* Orange buttons - Always light mode orange (LAPORAN PAGES ONLY) */
+body.laporan-page html.dark button.bg-orange-600,
+body.laporan-page html.dark button.bg-orange-700,
+body.laporan-page html.dark button.bg-orange-800,
+body.laporan-page html.dark button.bg-orange-900,
+body.laporan-page html.dark a.bg-orange-600,
+body.laporan-page html.dark a.bg-orange-700,
+body.laporan-page html.dark a.bg-orange-800,
+body.laporan-page html.dark a.bg-orange-900,
+body.laporan-page html.dark button[class*="bg-orange-"],
+body.laporan-page html.dark a[class*="bg-orange-"] {
+    background-color: #ea580c !important;
+    color: white !important;
+}
+
+body.laporan-page html.dark button.bg-orange-600:hover,
+body.laporan-page html.dark button.bg-orange-700:hover,
+body.laporan-page html.dark button.bg-orange-800:hover,
+body.laporan-page html.dark button.bg-orange-900:hover,
+body.laporan-page html.dark a.bg-orange-600:hover,
+body.laporan-page html.dark a.bg-orange-700:hover,
+body.laporan-page html.dark a.bg-orange-800:hover,
+body.laporan-page html.dark a.bg-orange-900:hover,
+body.laporan-page html.dark button[class*="bg-orange-"]:hover,
+body.laporan-page html.dark a[class*="bg-orange-"]:hover {
+    background-color: #c2410c !important;
+}
+
+/* Purple buttons - Always light mode purple (LAPORAN PAGES ONLY) */
+body.laporan-page html.dark button.bg-purple-600,
+body.laporan-page html.dark button.bg-purple-700,
+body.laporan-page html.dark button.bg-purple-800,
+body.laporan-page html.dark button.bg-purple-900,
+body.laporan-page html.dark a.bg-purple-600,
+body.laporan-page html.dark a.bg-purple-700,
+body.laporan-page html.dark a.bg-purple-800,
+body.laporan-page html.dark a.bg-purple-900,
+body.laporan-page html.dark button[class*="bg-purple-"],
+body.laporan-page html.dark a[class*="bg-purple-"] {
+    background-color: #9333ea !important;
+    color: white !important;
+}
+
+body.laporan-page html.dark button.bg-purple-600:hover,
+body.laporan-page html.dark button.bg-purple-700:hover,
+body.laporan-page html.dark button.bg-purple-800:hover,
+body.laporan-page html.dark button.bg-purple-900:hover,
+body.laporan-page html.dark a.bg-purple-600:hover,
+body.laporan-page html.dark a.bg-purple-700:hover,
+body.laporan-page html.dark a.bg-purple-800:hover,
+body.laporan-page html.dark a.bg-purple-900:hover,
+body.laporan-page html.dark button[class*="bg-purple-"]:hover,
+body.laporan-page html.dark a[class*="bg-purple-"]:hover {
+    background-color: #7c3aed !important;
+}
+
+/* Gray buttons - Always light mode gray (LAPORAN PAGES ONLY) */
+body.laporan-page html.dark button.bg-gray-300,
+body.laporan-page html.dark button.bg-gray-400,
+body.laporan-page html.dark button.bg-gray-500,
+body.laporan-page html.dark button.bg-gray-600,
+body.laporan-page html.dark button.bg-gray-700,
+body.laporan-page html.dark button.bg-gray-800,
+body.laporan-page html.dark button.bg-gray-900,
+body.laporan-page html.dark a.bg-gray-300,
+body.laporan-page html.dark a.bg-gray-400,
+body.laporan-page html.dark a.bg-gray-500,
+body.laporan-page html.dark a.bg-gray-600,
+body.laporan-page html.dark a.bg-gray-700,
+body.laporan-page html.dark a.bg-gray-800,
+body.laporan-page html.dark a.bg-gray-900,
+body.laporan-page html.dark button[class*="bg-gray-"],
+body.laporan-page html.dark a[class*="bg-gray-"] {
+    background-color: #d1d5db !important;
+    color: #1f2937 !important;
+}
+
+body.laporan-page html.dark button.bg-gray-300:hover,
+body.laporan-page html.dark button.bg-gray-400:hover,
+body.laporan-page html.dark button.bg-gray-500:hover,
+body.laporan-page html.dark button.bg-gray-600:hover,
+body.laporan-page html.dark button.bg-gray-700:hover,
+body.laporan-page html.dark button.bg-gray-800:hover,
+body.laporan-page html.dark button.bg-gray-900:hover,
+body.laporan-page html.dark a.bg-gray-300:hover,
+body.laporan-page html.dark a.bg-gray-400:hover,
+body.laporan-page html.dark a.bg-gray-500:hover,
+body.laporan-page html.dark a.bg-gray-600:hover,
+body.laporan-page html.dark a.bg-gray-700:hover,
+body.laporan-page html.dark a.bg-gray-800:hover,
+body.laporan-page html.dark a.bg-gray-900:hover,
+body.laporan-page html.dark button[class*="bg-gray-"]:hover,
+body.laporan-page html.dark a[class*="bg-gray-"]:hover {
+    background-color: #9ca3af !important;
+}

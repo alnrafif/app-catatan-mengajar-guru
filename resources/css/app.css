@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Sidebar Styles */
+.sidebar {
+    @apply w-64 bg-white dark:bg-gray-800 border-r border-gray-200 dark:border-gray-700 
+           transition-all duration-300 ease-in-out;
+}
+
+.sidebar-collapsed {
+    @apply w-16;
+}
+
+/* Navigation Link Styles untuk Sidebar */
+/* SEBELUM (mungkin error): */
+.nav-link-soft {
+    @apply flex items-center px-4 py-3 
+           text-sm text-gray-700 dark:text-gray-300 
+           hover:text-purple-600 dark:hover:text-purple-400 
+           hover:bg-gray-50 dark:hover:bg-gray-700/50 
+           rounded-xl transition-all duration-300;
+ }
+
+/* SESUDAH (perbaiki): */
+.nav-link-soft {
+    @apply flex items-center px-4 py-3 
+           text-sm text-gray-700 dark:text-gray-300 
+           hover:text-purple-600 dark:hover:text-purple-400 
+           hover:bg-gray-50 dark:hover:bg-gray-700/50 
+           rounded-xl transition-all duration-300;
+}
+
+/* Mobile sidebar animation */
+.sidebar-mobile-enter {
+    transform: translateX(-100%);
+}
+.sidebar-mobile-enter-active {
+    transform: translateX(0);
+    transition: transform 300ms ease-in-out;
+}
+.sidebar-mobile-exit {
+    transform: translateX(0);
+}
+.sidebar-mobile-exit-active {
+    transform: translateX(-100%);
+    transition: transform 300ms ease-in-out;
+}
+
+/* Custom CSS untuk dashboard */
+.dashboard-card {
+    @apply bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-6;
+    transition: all 0.3s ease;
+}
+
+.dashboard-card:hover {
+    @apply shadow-xl;
+    transform: translateY(-4px);
+}
+
+.stat-card {
+    @apply relative overflow-hidden;
+}
+
+.stat-card::before {
+    content: '';
+    @apply absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-blue-500 to-purple-500;
+}
+
+.hover-lift {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Gradient backgrounds */
+.gradient-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.gradient-success {
+    background: linear-gradient(135deg, #68d391 0%, #38a169 100%);
+}
+
+.gradient-warning {
+    background: linear-gradient(135deg, #f6ad55 0%, #dd6b20 100%);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    @apply bg-gray-100 dark:bg-gray-800;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-gray-400 dark:bg-gray-600;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-500 dark:bg-gray-500;
+}
+
+/* Animation classes */
+.fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.pulse-subtle {
+    animation: pulse-subtle 2s infinite;
+}
+
+@keyframes pulse-subtle {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.8; }
+}

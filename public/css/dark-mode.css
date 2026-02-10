@@ -1,0 +1,172 @@
+/* Dark Mode Stylesheet */
+html.dark {
+    color-scheme: dark;
+}
+
+html.dark body {
+    background-color: rgb(17, 24, 39) !important;
+    color: rgb(243, 244, 246) !important;
+}
+
+/* Sidebar */
+html.dark .w-64 {
+    background-color: rgb(31, 41, 55) !important;
+    color: rgb(243, 244, 246) !important;
+}
+
+/* Top Navigation */
+html.dark [class*="bg-white"] {
+    background-color: rgb(31, 41, 55) !important;
+    color: rgb(243, 244, 246) !important;
+}
+
+/* Main Content */
+html.dark main {
+    background-color: rgb(17, 24, 39) !important;
+    color: rgb(243, 244, 246) !important;
+}
+
+/* All Background Colors */
+html.dark .bg-gray-50,
+html.dark .bg-gray-100,
+html.dark .bg-gray-200 {
+    background-color: rgb(55, 65, 81) !important;
+}
+
+html.dark .bg-gray-800 {
+    background-color: rgb(31, 41, 55) !important;
+}
+
+html.dark .bg-gray-900 {
+    background-color: rgb(17, 24, 39) !important;
+}
+
+/* Text Colors */
+html.dark .text-gray-50,
+html.dark .text-gray-100,
+html.dark .text-gray-200,
+html.dark .text-gray-300,
+html.dark .text-gray-400 {
+    color: rgb(209, 213, 219) !important;
+}
+
+html.dark .text-gray-500,
+html.dark .text-gray-600 {
+    color: rgb(156, 163, 175) !important;
+}
+
+html.dark .text-gray-700,
+html.dark .text-gray-800,
+html.dark .text-gray-900 {
+    color: rgb(243, 244, 246) !important;
+}
+
+/* Borders */
+html.dark .border-gray-100,
+html.dark .border-gray-200,
+html.dark .border-gray-300,
+html.dark .border-gray-700 {
+    border-color: rgb(55, 65, 81) !important;
+}
+
+/* Shadows */
+html.dark .shadow-lg,
+html.dark .shadow-sm,
+html.dark .shadow {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Form Inputs */
+html.dark input,
+html.dark textarea,
+html.dark select {
+    background-color: rgb(55, 65, 81) !important;
+    color: rgb(243, 244, 246) !important;
+    border-color: rgb(75, 85, 99) !important;
+}
+
+html.dark input:focus,
+html.dark textarea:focus,
+html.dark select:focus {
+    background-color: rgb(55, 65, 81) !important;
+    color: rgb(243, 244, 246) !important;
+    border-color: rgb(59, 130, 246) !important;
+}
+
+/* Tables */
+html.dark table {
+    background-color: rgb(31, 41, 55) !important;
+}
+
+html.dark tr {
+    border-color: rgb(55, 65, 81) !important;
+}
+
+html.dark th,
+html.dark td {
+    color: rgb(243, 244, 246) !important;
+    border-color: rgb(55, 65, 81) !important;
+}
+
+/* Buttons with hover states */
+html.dark .hover\:bg-gray-100:hover {
+    background-color: rgb(55, 65, 81) !important;
+}
+
+html.dark .hover\:bg-gray-700:hover {
+    background-color: rgb(75, 85, 99) !important;
+}
+
+/* Cards and modals */
+html.dark .rounded-lg {
+    background-color: rgb(31, 41, 55) !important;
+}
+
+/* Scrollbar */
+html.dark ::-webkit-scrollbar {
+    width: 10px;
+}
+
+html.dark ::-webkit-scrollbar-track {
+    background: rgb(17, 24, 39);
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+    background: rgb(55, 65, 81);
+    border-radius: 5px;
+}
+
+html.dark ::-webkit-scrollbar-thumb:hover {
+    background: rgb(75, 85, 99);
+}
+
+/* Mobile menu */
+html.dark #mobileMenu {
+    background-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+html.dark #mobileMenu > div {
+    background-color: rgb(31, 41, 55) !important;
+}
+
+/* Dropdown menus */
+html.dark .group-hover\:opacity-100 {
+    background-color: rgb(31, 41, 55) !important;
+    color: rgb(243, 244, 246) !important;
+}
+
+/* Alert messages */
+html.dark .alert {
+    background-color: rgb(31, 41, 55) !important;
+    color: rgb(243, 244, 246) !important;
+    border-color: rgb(55, 65, 81) !important;
+}
+
+/* Links */
+html.dark a {
+    color: rgb(147, 197, 253) !important;
+}
+
+html.dark a:hover {
+    color: rgb(191, 219, 254) !important;
+}

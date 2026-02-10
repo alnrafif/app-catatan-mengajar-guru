@@ -1,0 +1,275 @@
+/* VitePress Complete CSS - Dark Mode Switch */
+@font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url(/assets/inter-roman-latin.Di8DUHzh.woff2) format("woff2");
+    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD
+}
+
+:root {
+    --vp-c-white: #ffffff;
+    --vp-c-black: #000000;
+    --vp-c-neutral: var(--vp-c-black);
+    --vp-c-neutral-inverse: var(--vp-c-white);
+    --vp-c-gray-1: #dddde3;
+    --vp-c-gray-2: #e4e4e9;
+    --vp-c-gray-3: #ebebef;
+    --vp-c-gray-soft: rgba(142, 150, 170, .14);
+    --vp-c-indigo-1: #3451b2;
+    --vp-c-indigo-2: #3a5ccc;
+    --vp-c-indigo-3: #5672cd;
+    --vp-c-indigo-soft: rgba(100, 108, 255, .14);
+    --vp-c-bg: #ffffff;
+    --vp-c-bg-alt: #f6f6f7;
+    --vp-c-bg-elv: #ffffff;
+    --vp-c-bg-soft: #f6f6f7;
+    --vp-c-border: #c2c2c4;
+    --vp-c-divider: #e2e2e3;
+    --vp-c-gutter: #e2e2e3;
+    --vp-c-text-1: rgba(60, 60, 67);
+    --vp-c-text-2: rgba(60, 60, 67, .78);
+    --vp-c-text-3: rgba(60, 60, 67, .56);
+    --vp-font-family-base: "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --vp-font-family-mono: ui-monospace, "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", monospace;
+    --vp-c-brand-1: var(--vp-c-indigo-1);
+    --vp-c-brand-2: var(--vp-c-indigo-2);
+    --vp-c-brand-3: var(--vp-c-indigo-3);
+    --vp-c-brand-soft: var(--vp-c-indigo-soft);
+    --vp-c-switch-bg: var(--vp-c-gray-2);
+    --vp-c-switch-bg-hover: var(--vp-c-gray-3);
+    --vp-c-switch-dot-bg: var(--vp-c-white);
+    --vp-shadow-1: 0 1px 2px rgba(0, 0, 0, .04), 0 1px 2px rgba(0, 0, 0, .06);
+    --vp-shadow-2: 0 3px 12px rgba(0, 0, 0, .07), 0 1px 4px rgba(0, 0, 0, .07);
+}
+
+.dark {
+    --vp-c-neutral: var(--vp-c-white);
+    --vp-c-neutral-inverse: var(--vp-c-black);
+    --vp-c-gray-1: #515c67;
+    --vp-c-gray-2: #414853;
+    --vp-c-gray-3: #32363f;
+    --vp-c-gray-soft: rgba(101, 117, 133, .16);
+    --vp-c-indigo-1: #a8b1ff;
+    --vp-c-indigo-2: #5c73e7;
+    --vp-c-indigo-3: #3e63dd;
+    --vp-c-indigo-soft: rgba(100, 108, 255, .16);
+    --vp-c-bg: #1b1b1f;
+    --vp-c-bg-alt: #161618;
+    --vp-c-bg-elv: #202127;
+    --vp-c-bg-soft: #202127;
+    --vp-c-border: #3c3f44;
+    --vp-c-divider: #2e2e32;
+    --vp-c-gutter: #000000;
+    --vp-c-text-1: rgba(255, 255, 245, .86);
+    --vp-c-text-2: rgba(235, 235, 245, .6);
+    --vp-c-text-3: rgba(235, 235, 245, .38);
+    --vp-c-brand-1: var(--vp-c-indigo-1);
+    --vp-c-brand-2: var(--vp-c-indigo-2);
+    --vp-c-brand-3: var(--vp-c-indigo-3);
+    --vp-c-brand-soft: var(--vp-c-indigo-soft);
+    --vp-c-switch-bg: var(--vp-c-gray-2);
+    --vp-c-switch-bg-hover: var(--vp-c-gray-3);
+    --vp-c-switch-dot-bg: var(--vp-c-white);
+}
+
+/* VitePress Switch - Exact Replica */
+.VPSwitch {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 22px;
+    background-color: var(--vp-c-switch-bg);
+    border: none;
+    border-radius: 11px;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+    padding: 0;
+    margin: 0;
+    outline: none;
+    box-sizing: border-box;
+    font-family: var(--vp-font-family-base);
+}
+
+.VPSwitch:hover {
+    background-color: var(--vp-c-switch-bg-hover);
+}
+
+.VPSwitch .check {
+    position: absolute;
+    left: 2px;
+    width: 18px;
+    height: 18px;
+    background-color: var(--vp-c-switch-dot-bg);
+    border-radius: 50%;
+    transition: transform 0.25s cubic-bezier(0.3, 1.1, 0.4, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--vp-shadow-1);
+}
+
+.VPSwitch .icon {
+    position: relative;
+    width: 14px;
+    height: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.VPSwitch .vpi-sun,
+.VPSwitch .vpi-moon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: all 0.25s ease;
+    width: 14px;
+    height: 14px;
+    color: var(--vp-c-text-1);
+}
+
+/* VitePress Sun Icon - Exact SVG */
+.VPSwitch .vpi-sun {
+    opacity: 1;
+}
+
+.VPSwitch .vpi-sun::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 14px;
+    height: 14px;
+    background: none;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41'/%3E%3C/svg%3E") no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41'/%3E%3C/svg%3E") no-repeat;
+    -webkit-mask-size: 100% 100%;
+    mask-size: 100% 100%;
+    background-color: currentColor;
+}
+
+/* VitePress Moon Icon - Exact SVG */
+.VPSwitch .vpi-moon {
+    opacity: 0;
+}
+
+.VPSwitch .vpi-moon::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 14px;
+    height: 14px;
+    background: none;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z'/%3E%3C/svg%3E") no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z'/%3E%3C/svg%3E") no-repeat;
+    -webkit-mask-size: 100% 100%;
+    mask-size: 100% 100%;
+    background-color: currentColor;
+}
+
+/* Dark Mode State - Exact VitePress Behavior */
+.dark .VPSwitch {
+    background-color: var(--vp-c-switch-bg);
+}
+
+.dark .VPSwitch:hover {
+    background-color: var(--vp-c-switch-bg-hover);
+}
+
+.dark .VPSwitch .check {
+    transform: translateX(22px);
+    background-color: #000000 !important; /* Black dot background like FlexPilot */
+}
+
+.dark .VPSwitch .vpi-sun {
+    opacity: 0;
+}
+
+.dark .VPSwitch .vpi-moon {
+    opacity: 1;
+    color: #ffffff !important; /* White moon icon with black background */
+}
+
+/* Focus Styles */
+.VPSwitch:focus-visible {
+    outline: 2px solid var(--vp-c-brand-1);
+    outline-offset: 2px;
+}
+
+/* Accessibility */
+.VPSwitch[role="switch"] {
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+/* Animation for better UX */
+@media (prefers-reduced-motion: reduce) {
+    .VPSwitch,
+    .VPSwitch *,
+    .VPSwitch *::before,
+    .VPSwitch *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        transition-delay: 0.01ms !important;
+    }
+}
+
+/* Size variants */
+.VPSwitchAppearance {
+    width: 44px;
+    height: 22px;
+}
+
+.VPSwitchAppearance .check {
+    width: 18px;
+    height: 18px;
+}
+
+.VPSwitchAppearance .icon {
+    width: 14px;
+    height: 14px;
+}
+
+.VPSwitchAppearance .vpi-sun,
+.VPSwitchAppearance .vpi-moon {
+    width: 14px;
+    height: 14px;
+}
+
+/* Additional VitePress utilities */
+[class^="vpi-"],
+[class*=" vpi-"] {
+    width: 1em;
+    height: 1em;
+    display: inline-block;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+[class^="vpi-"]:not(.bg),
+[class*=" vpi-"]:not(.bg) {
+    -webkit-mask: var(--icon) no-repeat;
+    mask: var(--icon) no-repeat;
+    -webkit-mask-size: 100% 100%;
+    mask-size: 100% 100%;
+    background-color: currentColor;
+    color: inherit;
+}
+
+.vpi-sun {
+    --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41'/%3E%3C/svg%3E");
+}
+
+.vpi-moon {
+    --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z'/%3E%3C/svg%3E");
+}

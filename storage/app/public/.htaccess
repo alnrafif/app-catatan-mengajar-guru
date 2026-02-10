@@ -1,0 +1,55 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Handle Authorization Header
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+</IfModule>
+
+# Ensure proper MIME types for images
+<IfModule mod_mime.c>
+    AddType image/jpeg .jpg .jpeg
+    AddType image/png .png
+    AddType image/gif .gif
+    AddType image/webp .webp
+    AddType image/svg+xml .svg .svgz
+    AddType image/x-icon .ico
+</IfModule>
+
+# Set proper headers for caching and CORS
+<IfModule mod_headers.c>
+    # Allow cross-origin requests for images
+    <FilesMatch "\.(jpg|jpeg|png|gif|webp|svg|svgz|ico)$">
+        Header always set Access-Control-Allow-Origin "*"
+        Header always set Access-Control-Allow-Methods "GET, POST, OPTIONS"
+        Header always set Access-Control-Allow-Headers "Content-Type"
+        
+        # Cache control for images
+        Header always set Cache-Control "public, max-age=31536000"
+        Header always set Expires "access plus 1 year"
+    </FilesMatch>
+</IfModule>
+
+# Prevent execution of PHP files in storage
+<FilesMatch "\.php$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Prevent access to hidden files
+<FilesMatch "^\.">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Allow access to images and common web assets
+<FilesMatch "\.(jpg|jpeg|png|gif|webp|svg|svgz|ico|css|js|woff|woff2|ttf|eot)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
+
+# Ensure directory listing is disabled
+Options -Indexes
+
+# Set default character encoding
+AddDefaultCharset UTF-8
