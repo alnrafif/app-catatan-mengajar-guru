@@ -185,8 +185,63 @@ class StorageFixer
             echo "  🗑️  Removed existing symbolic link\n";
         }
         
-        symlink(storage_path('app/public'), $storageLink);
-        echo "  ✅ Created symbolic link: public/storage → storage/app/public\n";
+        try {
+            // Try to create symbolic link as administrator
+            if (function_exists('exec')) {
+                exec('mklink /D "' . str_replace('/', '\\', $storageLink) . '" "' . str_replace('/', '\\', storage_path('app/public')) . '" 2>nul', $output, $return);
+                if ($return === 0) {
+                    echo "  ✅ Created symbolic link: public/storage → storage/app/public\n";
+                    return;
+                }
+            }
+            
+            // Fallback to regular symlink
+            symlink(storage_path('app/public'), $storageLink);
+            echo "  ✅ Created symbolic link: public/storage → storage/app/public\n";
+        } catch (Exception $e) {
+            echo "  ⚠️  Cannot create symbolic link. Creating junction instead...\n";
+            
+            if (is_dir($storageLink)) {
+                $this->removeDirectory($storageLink);
+            }
+            
+            // Create junction point (Windows alternative to symlink)
+            if (function_exists('exec')) {
+                $cmd = 'mklink /J "' . str_replace('/', '\\', $storageLink) . '" "' . str_replace('/', '\\', storage_path('app/public')) . '"';
+                exec($cmd, $output, $return);
+                
+                if ($return === 0) {
+                    echo "  ✅ Created junction: public/storage → storage/app/public\n";
+                    return;
+                }
+            }
+            
+            echo "  ⚠️  Cannot create junction. Creating directory copy instead...\n";
+            
+            mkdir($storageLink, 0755, true);
+            $this->copyDirectory(storage_path('app/public'), $storageLink);
+            echo "  ✅ Created directory copy: public/storage → storage/app/public\n";
+            echo "  ⚠️  Note: Directory copy won't auto-update. Run this script after uploading new images.\n";
+        }
+    }
+
+    protected function copyDirectory($source, $destination)
+    {
+        if (!is_dir($destination)) {
+            mkdir($destination, 0755, true);
+        }
+        
+        $files = array_diff(scandir($source), ['.', '..']);
+        foreach ($files as $file) {
+            $sourcePath = $source . '/' . $file;
+            $destPath = $destination . '/' . $file;
+            
+            if (is_dir($sourcePath)) {
+                $this->copyDirectory($sourcePath, $destPath);
+            } else {
+                copy($sourcePath, $destPath);
+            }
+        }
     }
 
     protected function removeDirectory($dir)
