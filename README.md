@@ -225,14 +225,6 @@ DB_PASSWORD=password
 - **Config/database.php** - Konfigurasi database
 - **Config/filesystems.php** - Konfigurasi storage
 
-### **Guidelines**
-- Ikuti coding style yang sudah ditetapkan
-- Tambahkan test untuk fitur baru
-- Update dokumentasi yang relevan
-- Pastikan semua test lolos
-
-## 📝 Changelog
-
 ### **Version 1.0.0** - 2024-02-10
 - ✨ Initial release
 - ✅ Core features implemented
